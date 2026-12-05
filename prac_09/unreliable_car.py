@@ -15,9 +15,6 @@ class UnreliableCar(Car):
         super().__init__(name, fuel)
         self.reliability = reliability
 
-    # def __str__(self):
-    #     """Return a string representation """
-
     def drive(self, distance):
         """Drive the car if a randomly generated number from 1-100 is less than reliability"""
         if random.randint(0, 100) < int(self.reliability):
