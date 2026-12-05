@@ -18,7 +18,7 @@ class SilverServiceTaxi(Taxi):
 
     def __str__(self):
         """Return a string representation of a Taxi trip including flagfall charge."""
-        return f"{super().__str__()}, {self.current_fare_distance}km on current fare, ${self.price_per_km:.2f}/km plus flagfall of ${self.flagfall}"
+        return f"{super().__str__()}, {self.current_fare_distance}km on current fare, ${self.price_per_km:.2f}/km plus flagfall of ${self.flagfall:.2f}"
 
 
     def get_fare(self):
