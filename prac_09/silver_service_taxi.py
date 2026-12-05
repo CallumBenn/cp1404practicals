@@ -23,5 +23,5 @@ class SilverServiceTaxi(Taxi):
 
     def get_fare(self):
         """Return the price for the Taxi trip plus flagfall charge."""
-        return (self.price_per_km * self.current_fare_distance) + self.flagfall
+        return super().get_fare() + self.flagfall
 
